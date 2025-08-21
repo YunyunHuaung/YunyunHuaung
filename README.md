@@ -1,16 +1,44 @@
-## Hi there 👋
+## 嗨，大家好 👋  
 
-<!--
-**YunyunHuaung/YunyunHuaung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是 **Yun Yun**，一位正在學習 **全端開發與人工智慧 (AI)** 的初學者。  
+這裡是我的 GitHub 個人檔案，很高興能和大家分享！ 🚀  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 目前正在做的事
+- 建立個人學習專案  
+- 練習使用 **Python** 與 **C#**  
+- 嘗試把課堂題目轉成程式專案  
+
+---
+
+### 🌱 正在學習
+- **資料分析與 AI 基礎**  
+- **GitHub 版本控制與協作**  
+
+---
+
+### 👯 想合作的方向
+- 初學者交流學習  
+- 小型專案開發  
+- AI 應用實作  
+
+---
+
+### 🤔 需要幫助的部分
+- 程式除錯與最佳化  
+- 如何規劃大型專案  
+- 系統架構的學習  
+
+---
+
+### 📫 聯絡方式
+- ✉️ Email: **karry910207@gmail.com**  
+
+
+---
+
+### ⚡ 有趣的事實
+- 熱愛探索新科技與未來趨勢 ✨  
+
+---
